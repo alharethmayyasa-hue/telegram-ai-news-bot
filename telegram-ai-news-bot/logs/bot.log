@@ -1,0 +1,8 @@
+2026-03-26 22:52:16,892 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581040:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/getMe "HTTP/1.1 401 Unauthorized"
+2026-03-26 22:53:46,025 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581048:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/getMe "HTTP/1.1 200 OK"
+2026-03-26 22:53:47,699 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581048:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/getUpdates "HTTP/1.1 200 OK"
+2026-03-26 22:55:55,222 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581048:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/getUpdates "HTTP/1.1 200 OK"
+2026-03-26 22:55:55,496 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581048:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/sendMessage "HTTP/1.1 400 Bad Request"
+2026-03-26 22:56:09,850 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581048:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/sendMessage "HTTP/1.1 400 Bad Request"
+2026-03-26 22:56:21,908 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581048:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/sendMessage "HTTP/1.1 200 OK"
+2026-03-26 22:56:22,108 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot8635581048:AAGiLzGvaEImVr_QRZpvszGxt9XqLA1KJB0/sendMessage "HTTP/1.1 200 OK"
